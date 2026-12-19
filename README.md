@@ -10,25 +10,12 @@
   <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
 </div>
 
-Hi I'm Roderick. A SWE currently working on IoT applications at Target. I find joy in learning more and more about software; how to write it, how to test it, how to deploy and employ it for the greater good of myself and those around me.
+Hi I'm Roderick. A SWE currently working on Event Driven applications at Target. I find joy in learning more and more about software; how to write it, how to test it, how to deploy and employ it for the greater good of myself and those around me.
+
+Most of my experience is in Kotlin, but applications of any type I'd love to contribute to!
 
 ## Currently Learning
-
-- Python & using it to build apps that use LLMs
+- Agentic Programming
 - Mechatronics & embedded applications
-- Biological topics -> the human microbiome, CNS, Neurology, etc
+- 日本語! 
 
-## A few things I've read recently that I want to share
-
-- [BigTable - Distributed Storage System by Google]
-  - paper: https://research.google.com/archive/bigtable.html
- 
-
-- [Letta Ai (MemGPT)]: A Step Towards LLMs as Operating Systems
-  - [research paper](https://arxiv.org/pdf/2310.08560.pdf)
-  - [github](https://github.com/cpacker/MemGPT/tree/main)
-  - doing a book club around this!
- 
-- [MemPalace]
-  - website: https://www.mempalace.tech/
-  - ^^encoding and not using a tokenizer for long-term memory!!!?!?!?! 
